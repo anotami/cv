@@ -1,0 +1,27 @@
+# Gabriel Pizarro García
+
+> Ejecutivo de CX, Operaciones, Workforce Management e IA aplicada. Fundador de Feel The Data, consultora de contact centers en Lima, Perú.
+
+Gabriel Pizarro García lleva más de 20 años liderando operaciones de Customer Experience en telcos, BPOs y tecnología en Hispanoamérica. Es Gerente de Atención al Cliente en Integratel Perú (Movistar) y, desde 2020, fundador de Feel The Data.
+
+Feel The Data trabaja CX, operaciones, WFM e inteligencia artificial aplicada a contact centers. El servicio de entrada es el Diagnóstico Express: auditoría de 2 semanas (WFM, calidad, liderazgo y datos) con informe de madurez, mapa de brechas y roadmap de 90 días. También ofrece un programa de transformación de 3 a 6 meses y capacitación in-company.
+
+## Sitio
+
+- [Inicio](https://www.gabrielpizarro.com/): perfil, trayectoria e impacto
+- [Feel The Data y Diagnóstico Express](https://www.gabrielpizarro.com/#feelthedata): servicios de la consultora
+- [CV](https://www.gabrielpizarro.com/cv-pdf.html): currículum
+- [Artículos](https://www.gabrielpizarro.com/#content): publicaciones del sitio
+
+## Herramientas gratuitas
+
+- [Diagnóstico de Madurez Operativa](https://www.gabrielpizarro.com/diagnostico.html): 24 preguntas, 6 minutos, 6 ejes de una operación de contact center
+- [Relevamiento Operativo](https://www.gabrielpizarro.com/relevamiento.html): auditoría por rol (WFM, Supervisión, Calidad, RRHH y Gerencia), cumple / no cumple y mapa de brechas
+
+## Artículos publicados
+
+- [Por qué ya no deberías depender de un solo LLM](https://www.gabrielpizarro.com/articulos/arquitectura-ia-multiagente.html): arquitecturas de IA multiagente, fallback y LLMs locales
+- [Estamos analizando mal: el problema con los promedios](https://www.gabrielpizarro.com/articulos/el-problema-con-los-promedios.html): por qué el promedio simplista distorsiona las decisiones operativas
+- [Soporte no es solo ejecución. Es señal y brújula](https://www.gabrielpizarro.com/articulos/soporte-como-senal-y-brujula.html): el soporte al cliente como fuente de señales sobre la operación
+
+Contacto: gabriel.pizarro.garcia@gmail.com · https://www.linkedin.com/in/gabrielpizarro
